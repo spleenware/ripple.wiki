@@ -44,4 +44,47 @@ Removes the TOP message in the incoming message queue.
 {message-text} - the plain text of the message
 
 
+## Arduino -> App
+
+**Identity Response**
+> I:{max-message-len},{firmware-ver}
+
+Sent in response to the "i" (set identity) command.
+
+**Message Queued For Sending**
+> O:{checksum}
+
+Sent in response to the "t" command if the message has been queued for sending over the mesh. {checksum} is the ACK code we need to look out for. (decimal, 32-bit)
+
+**Unable to Queue Message**
+> E:
+
+The "t" command was not successful.
+
+**Message/ACK Queue 'Tickle'**
+> T:
+
+These can arrive at any time, and is an indication that the app should now Poll ("p") the message/ACK queue.
+
+**Friend Updated Response**
+> F:{id}
+
+Sent as a response to the "f" command, to indicate that the friend shared-secret has now been stored. {id} is the node ID in decimal, or 0 if an error occurred.
+
+**Received ACK**
+> A:{checksum}
+
+This is in response to a Poll "p" command. It is up to app to send the "d" command to delete it from queue.
+The destination node has sent back an ACK for a message we sent. {checksum} is the decimal, 32-bit code, which should match the one in the "O" response.
+
+**Received Text Message**
+> M:{from},{msg-id},{message-text}
+
+This is in response to a Poll "p" command. It is up to app to send the "d" command to delete it from queue.
+
+**Received a Datagram**
+> D:{from},{rssi},{hex-bytes-payload}
+
+These can arrive at any time, and are NOT queued/polled. So, if the app misses these, the datagram is lost.
+
 
