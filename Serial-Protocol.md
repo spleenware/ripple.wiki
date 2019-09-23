@@ -43,11 +43,6 @@ Removes the TOP message in the incoming message queue.
 {seq-no} - for retries, increment this from 0..n
 {message-text} - the plain text of the message
 
-**Cancel Pending ACK**
-> x{checksum}
-
-After sending a text message, and presumably after a number of retries, the app must 'release' the pending ACK code manually, if it has now given up waiting for the ACK. (This is not needed if we DO actually receive the ACK, "A:" response)
-
 
 ## Arduino -> App
 
