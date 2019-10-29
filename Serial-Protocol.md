@@ -5,10 +5,11 @@ Also, the protocol is text-based, rather than binary, with each command or respo
 ## App -> Arduino
 
 **Set Identity** 
-> i{id},{group-id}
+> i{id},{group-id},{radio-frequency}
 
 {id} is the decimal ID of this node, between 1..254.
 {group-id} is the decimal group this node is in (1..254)
+Optional: {radio-frequency} the LoRa frequency to use (between 433 and 928)
 
 **Set Realtime Clock**
 > c{UTC-time-in-millis-div-100}
