@@ -15,6 +15,14 @@ While in the Device Provision UI you only connect a Ripple device once you are r
 The main screen lists the various nodes defined in your network, and looks like this:
 ![](https://lh3.googleusercontent.com/1hbCkCn4E_qy-0XgJXWdZKcs_0mytXkdft9DV6Zi2htbLR_wcgnGfQ6L9TQtmbqbxG0=w320-rw)
 
+## About Groups
+
+At the top of the list is a 'Group ID' selector, and a 'pencil' icon. You can actually define and program _multiple_ networks, each with a unique group ID. By default, group ID zero is selected.
+
+Tap on the pencil icon to change settings for the entire group. At present this is just the LoRa frequency you wish to use.
+
+## Defining Nodes
+
 The 'Home' node should always have an ID of 1, and represents you the admin.
 
 You can import other Messenger app users by scanning their QR code, just like in the Messenger app. (tap on the 'SCAN' menu in the top actionbar)
@@ -30,3 +38,5 @@ In the Device Provision screen, there will be little 'computer chip' icons next 
 The Program process should detect if the firmware is invalid an show an error if there is a mismatch.
 
 Connect the target Ripple device via USB, then tap the 'Program' button. (NOTE: for GPS Tracker nodes, there is currently a glitch where the GPS receiver will take anywhere up to about 10 seconds to initialize. The USB connection won't be active until that initialization completes, so wait a bit, until tapping 'Program')
+
+What actually happens here is that the device will receive its ID, config, and will also obtain an encryption shared secret for communicating with Node 1. These are all persisted in the device's EEPROM, so will survive reboots.
