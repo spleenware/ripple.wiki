@@ -13,7 +13,7 @@ While in the Device Provision UI you only connect a Ripple device once you are r
 
 ## Device Provision
 The main screen lists the various nodes defined in your network, and looks like this:
-![](https://lh3.googleusercontent.com/1hbCkCn4E_qy-0XgJXWdZKcs_0mytXkdft9DV6Zi2htbLR_wcgnGfQ6L9TQtmbqbxG0=w2880-h1468-rw)
+![](https://lh3.googleusercontent.com/1hbCkCn4E_qy-0XgJXWdZKcs_0mytXkdft9DV6Zi2htbLR_wcgnGfQ6L9TQtmbqbxG0=w640-rw)
 
 The 'Home' node should always have an ID of 1, and represents you the admin.
 You can import other Messenger app users by scanning their QR code, just like in the Messenger app. (tap on the 'SCAN' menu in the top actionbar)
