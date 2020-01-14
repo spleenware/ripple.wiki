@@ -40,3 +40,22 @@ The Program process should detect if the firmware is invalid an show an error if
 Connect the target Ripple device via USB, then tap the 'Program' button. (NOTE: for GPS Tracker nodes, there is currently a glitch where the GPS receiver will take anywhere up to about 10 seconds to initialize. The USB connection won't be active until that initialization completes, so wait a bit, until tapping 'Program')
 
 What actually happens here is that the device will receive its ID, config, and will also obtain an encryption shared secret for communicating with Node 1. These are all persisted in the device's EEPROM, so will survive reboots.
+
+## Monitoring the network
+
+In the main UI, from the 'Ripple Commander' launcher icon, you will see three tabs: Home, Map, and History. In Home is a list of other nodes (excluding yourself, ie. 'Home'). In Map tab, you will see a Google Map, with live GPS Tracker locations (in red), and whatever GeoFence regions you have defined. (in green) The History tab shows a list of alerts that have been generated in the network (eg. GPS Tracker geo-fence alerts, or triggered Sensor alerts).
+
+### Sensor Nodes
+
+Tap on the item in the Home list to see the current status of the sensor. If it cannot be reached the RSSI field will eventually show 'Timed Out'. Otherwise the current battery level, and sensor value will be displayed.
+
+### GPS Tracker Nodes
+
+This will show similar information as above, but will display current geo-location as lat/long, plus have three radio buttons for enabling/disabling the tracking of the device.
+* OFF - will turn tracking off
+* LIVE TRACK - will turn on tracking and show location in the Map tab
+* GEO FENCE - will turn on tracking, but in geo-fence mode. This does not show current location in Map, but will generate Alert messages on the device entering or exiting the select Geo Region.
+
+### Repeater Nodes
+
+For these you can just monitor the current battery level (and whether the device is actually reachable/online)
