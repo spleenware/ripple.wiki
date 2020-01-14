@@ -11,3 +11,11 @@ The Commander app currently only uses USB OTG for connecting to Ripple devices. 
 
 While in the Device Provision UI you only connect a Ripple device once you are ready to program it. So, once you've defined a Repeater, for instance, ie. assigned an ID, set any config params, you would then need to program those settings into the device.
 
+## Device Provision
+The main screen lists the various nodes defined in your network, and looks like this:
+![](https://lh3.googleusercontent.com/1hbCkCn4E_qy-0XgJXWdZKcs_0mytXkdft9DV6Zi2htbLR_wcgnGfQ6L9TQtmbqbxG0=w2880-h1468-rw)
+
+The 'Home' node should always have an ID of 1, and represents you the admin.
+You can import other Messenger app users by scanning their QR code, just like in the Messenger app. (tap on the 'SCAN' menu in the top actionbar)
+For Repeater, Sensor or GPS Tracker nodes, tap on the 'NEW' menu in the actionbar to define a new node.
+
