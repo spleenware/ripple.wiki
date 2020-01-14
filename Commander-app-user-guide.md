@@ -13,9 +13,20 @@ While in the Device Provision UI you only connect a Ripple device once you are r
 
 ## Device Provision
 The main screen lists the various nodes defined in your network, and looks like this:
-![](https://lh3.googleusercontent.com/1hbCkCn4E_qy-0XgJXWdZKcs_0mytXkdft9DV6Zi2htbLR_wcgnGfQ6L9TQtmbqbxG0=w640-rw)
+![](https://lh3.googleusercontent.com/1hbCkCn4E_qy-0XgJXWdZKcs_0mytXkdft9DV6Zi2htbLR_wcgnGfQ6L9TQtmbqbxG0=w320-rw)
 
 The 'Home' node should always have an ID of 1, and represents you the admin.
-You can import other Messenger app users by scanning their QR code, just like in the Messenger app. (tap on the 'SCAN' menu in the top actionbar)
-For Repeater, Sensor or GPS Tracker nodes, tap on the 'NEW' menu in the actionbar to define a new node.
 
+You can import other Messenger app users by scanning their QR code, just like in the Messenger app. (tap on the 'SCAN' menu in the top actionbar)
+
+For Repeater, Sensor or GPS Tracker nodes, tap on the 'NEW' menu in the actionbar to define a new node. In the next screen, enter a unique ID (2..254), a name, and select a Device Role (A new, randomized encryption key-pair will have automatically been generated for this node). The '...' button is for changing the node's configuration. For repeaters, this will be just the Transmit power level. For GPS Tracker nodes, you can also set how much movement needs to be detected before the location will be transmitted. For Sensors it is much more complicated, and will be covered in a separate section.
+
+Tap on 'SAVE' in the actionbar once you are done. This just saves the _definition_ of the node on the Android handset. You will next need to actually program these settings into an appropriate Ripple device.
+
+## Programming the devices
+
+In the Device Provision screen, there will be little 'computer chip' icons next to the nodes that can be programmed. Tap on these to enter the 'Program Device' screen. The Ripple compatible device will need to have an appropriate firmware already flashed to it. For Repeater nodes, the default 'Pager or Repeater' builds should have been used. For Sensor nodes, the Sensor firmware. And for GPS Tracker nodes, the GPS Tracker firmware should have been flashed.
+
+The Program process should detect if the firmware is invalid an show an error if there is a mismatch.
+
+Connect the target Ripple device via USB, then tap the 'Program' button. (NOTE: for GPS Tracker nodes, there is currently a glitch where the GPS receiver will take anywhere up to about 10 seconds to initialize. The USB connection won't be active until that initialization completes, so wait a bit, until tapping 'Program')
