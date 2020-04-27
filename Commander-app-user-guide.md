@@ -1,8 +1,6 @@
 ## Ripple Commander app
 This app is intended for the admin of a private IoT sensor network who wishes to setup a mesh network, or configure repeater nodes for use with Ripple Messenger users.
 
-Download from Google Play:  [https://play.google.com/store/apps/details?id=com.spleenware.deviceprovision](https://play.google.com/store/apps/details?id=com.spleenware.deviceprovision)
-
 Once installed, there are TWO Android launcher icons:
 1. Device Provision - this is for defining your nodes, changing configuration and settings, and actually programming the devices themselves (over USB)
 2. Ripple Commander - the main UI, for monitoring the network nodes, viewing alerts, and starting/stopping GPS tracker nodes.
