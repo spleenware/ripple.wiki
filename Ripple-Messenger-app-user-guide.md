@@ -4,6 +4,8 @@ The messenger app provides the user interface for the Ripple LoRa devices. It su
 
 Typically, you use the app in a private group, say on a camping trip. You need to coordinate amongst the group and assign each user a unique user-id, which is a number between 1 and 254. You also should set a unique display name, which other users will see, but this is not mandatory.
 
+![](https://lh3.googleusercontent.com/E7L8E1cEUK27Qp9iItbPKO9JcnjIxSEkCMTUVlsZkniYs0BoiY5acdWusIWPEdBPxKQ=w2880-h1468-rw)
+
 ## Public Key Encryption
 
 Once you complete the setup, a key-pair will be saved on your handset. When you share your contact details with other users in your group, your id, name and public key are copied over. The private key portion stays on your handset. This enables 256-bit ECC encryption between any two users, so that no one can snoop on messages sent.
@@ -14,6 +16,8 @@ Private keys are never stored on the Ripple devices, so you can actaully have a 
 
 Here you setup the connection type for the Ripple device, and also (in the **Advanced** section) whether your group will be using custom radio settings (frequency and spreading factor)
 
+![](https://lh3.googleusercontent.com/YfWawR7TvzsZHK1PFBKmHsLSSnf2KqSZoc_dLpEx93hJwEjE0xI_2dlTlzdA-lnUysw=w2880-h1468-rw)
+
 ### Bluetooth LE
 
 There is currently still a bug with this connection type.
@@ -22,7 +26,7 @@ There is currently still a bug with this connection type.
 
 Follow these steps:
 * Make sure no other Ripple devices are switched on! ie. pair your device in isolation, otherwise you could be pairing to some other device.
-* Go to the Bluetooth Settings in the handset's system preferences (typically under **Connect Devices**), then tap on **Pair new device**. Select **Ripple Device** from the list.
+* Go to the Bluetooth Settings in the handset's system preferences (typically under **Connected Devices**), then tap on **Pair new device**. Select **Ripple Device** from the list.
 * Go back to the Ripple Messenger app, back to the Preferences screen, and select the Bluetooth Classic option. The tap on **Choose Device** button, and tap on the 'Ripple Device' in the list.
 
 ### USB On-The-Go
