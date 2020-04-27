@@ -18,7 +18,7 @@ Download from Google Play: https://play.google.com/store/apps/details?id=com.spl
 
 Below are four Ripple devices you can purchase:
 
-![](https://lh6.googleusercontent.com/Z5D0Hv4y2uEydLW8ZJs7Um3W5XhaD3FfNEm8Gn1vOmsLC3QnDgoYb_5ah5fD4DVr6R9-HUCRMbzbZw=w2880-h1468-rw)
+![](https://drive.google.com/uc?id=1dZ9APntl7QZhr7CyuBzuwc5lmJis3RPR)
 
 * (Top-left): Bluetooth Messenger/Repeater with OLED screen
 * (Top-right): S.O.S enabled GPS Tracker
