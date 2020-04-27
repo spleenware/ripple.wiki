@@ -32,3 +32,12 @@ Follow these steps:
 ### USB On-The-Go
 
 This option is quite simple. Once selected, whenever you plug in the Ripple device it should start the connection. You will, however, be prompted by the Android system to accept the permission to connect with the peripheral. It's recommended to tick the 'Always use this app' checkbox, so that you won't be asked again. Also, this will add the benefit of auto-launching the Ripple Messenger app whenever you plug the device in.
+
+## Exchanging contact details
+
+To get started with your group, you need to exchange contact details with the users you wish to communicate with. There is now a special chat room supported by the app, which you enter by tapping on **EXCHANGE** on the app's toolbar. You will be prompted for a 4-digit pin, which other users must also type in.
+
+![](https://lh3.googleusercontent.com/o18BJceLjOuOKjKrjKaTXUV5FZj0J6RYPDxC2As79bL9HhR6sIV-oIXjAdFBnhOcaw=w1440-h620-rw)
+
+A temporary chat room will be created. Here you can share your contact details with the group by tapping on the **SHARE ME** button on the toolbar. You should see other users' details coming in. Just tap on each one to import into your app's contacts.
+
