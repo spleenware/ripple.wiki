@@ -16,7 +16,7 @@ Download from Google Play: https://play.google.com/store/apps/details?id=com.spl
 
 ## Purchase Devices
 
-Below are four Ripple devices you can purchase:
+Below are four types of Ripple devices you can purchase:
 
 ![](https://drive.google.com/uc?id=1dZ9APntl7QZhr7CyuBzuwc5lmJis3RPR)
 
