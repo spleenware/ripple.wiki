@@ -7,3 +7,24 @@ Typically, you use the app in a private group, say on a camping trip. You need t
 ## Public Key Encryption
 
 Once you complete the setup, a key-pair will be saved on your handset. When you share your contact details with other users in your group, your id, name and public key are copied over. The private key portion stays on your handset. This enables 256-bit ECC encryption between any two users, so that no one can snoop on messages sent.
+
+Private keys are never stored on the Ripple devices, so you can actaully have a pool of Ripple devices, say amongst a school group, where each user can use any of the devices. Once the Ripple device is turned off, all of the contact information and queued messages are lost. (but, are kept on the handset, of course)
+
+## Preferences Screen
+
+Here you setup the connection type for the Ripple device, and also (in the **Advanced** section) whether your group will be using custom radio settings (frequency and spreading factor)
+
+### Bluetooth LE
+
+There is currently still a bug with this connection type.
+
+### Bluetooth Classic
+
+Follow these steps:
+* Make sure no other Ripple devices are switched on! ie. pair your device in isolation, otherwise you could be pairing to some other device.
+* Go to the Bluetooth Settings in the handset's system preferences (typically under **Connect Devices**), then tap on **Pair new device**. Select **Ripple Device** from the list.
+* Go back to the Ripple Messenger app, back to the Preferences screen, and select the Bluetooth Classic option. The tap on **Choose Device** button, and tap on the 'Ripple Device' in the list.
+
+### USB On-The-Go
+
+This option is quite simple. Once selected, whenever you plug in the Ripple device it should start the connection. You will, however, be prompted by the Android system to accept the permission to connect with the peripheral. It's recommended to tick the 'Always use this app' checkbox, so that you won't be asked again. Also, this will add the benefit of auto-launching the Ripple Messenger app whenever you plug the device in.
