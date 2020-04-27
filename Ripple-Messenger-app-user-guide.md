@@ -4,7 +4,7 @@ The messenger app provides the user interface for the Ripple LoRa devices. It su
 
 Typically, you use the app in a private group, say on a camping trip. You need to coordinate amongst the group and assign each user a unique user-id, which is a number between 1 and 254. You also should set a unique display name, which other users will see, but this is not mandatory.
 
-![](https://lh3.googleusercontent.com/E7L8E1cEUK27Qp9iItbPKO9JcnjIxSEkCMTUVlsZkniYs0BoiY5acdWusIWPEdBPxKQ=w2880-h1468-rw)
+![](https://lh3.googleusercontent.com/E7L8E1cEUK27Qp9iItbPKO9JcnjIxSEkCMTUVlsZkniYs0BoiY5acdWusIWPEdBPxKQ=w1440-h620-rw)
 
 ## Public Key Encryption
 
@@ -16,7 +16,7 @@ Private keys are never stored on the Ripple devices, so you can actaully have a 
 
 Here you setup the connection type for the Ripple device, and also (in the **Advanced** section) whether your group will be using custom radio settings (frequency and spreading factor)
 
-![](https://lh3.googleusercontent.com/YfWawR7TvzsZHK1PFBKmHsLSSnf2KqSZoc_dLpEx93hJwEjE0xI_2dlTlzdA-lnUysw=w2880-h1468-rw)
+![](https://lh3.googleusercontent.com/YfWawR7TvzsZHK1PFBKmHsLSSnf2KqSZoc_dLpEx93hJwEjE0xI_2dlTlzdA-lnUysw=w1440-h620-rw)
 
 ### Bluetooth LE
 
