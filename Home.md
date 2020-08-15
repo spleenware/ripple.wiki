@@ -16,7 +16,7 @@ Download from Google Play: https://play.google.com/store/apps/details?id=com.spl
 
 ## Purchase Devices
 
-Below are four types of Ripple devices you can purchase:
+Below are five types of Ripple devices you can purchase:
 
 ![](https://drive.google.com/uc?id=1dZ9APntl7QZhr7CyuBzuwc5lmJis3RPR)
 
@@ -24,5 +24,9 @@ Below are four types of Ripple devices you can purchase:
 * (Top-right): S.O.S enabled GPS Tracker
 * (Bottom-left): GeoPager (GPS tracker + two-way pager) with OLED screen
 * (Bottom-right): USB-OTG Messenger/Repeater
+
+![](https://drive.google.com/uc?id=1uFNNusMozzOXFJS1U3C1J2TMSREqyVv8)
+
+And now, the general purpose Sensor Node! The connectors are for attaching any sensor module, like temperature sensor. The connectors are: GND (black), 3.3V (orange), 5V (red), Analog IN (yellow), Digital In (white)
 
 Please contact me via email if interested: mailto:admin@spleenware.com
