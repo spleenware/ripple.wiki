@@ -11,7 +11,7 @@ While in the Device Provision UI you only connect a Ripple device once you are r
 
 ## Device Provision
 The main screen lists the various nodes defined in your network, and looks like this:
-![](https://drive.google.com/uc?id=1wDtc015QF1ieYxP1CFAnRBISTlr8al97 {width=200px})
+![](https://drive.google.com/uc?id=1wDtc015QF1ieYxP1CFAnRBISTlr8al97 = 250x)
 
 ## About Groups
 
