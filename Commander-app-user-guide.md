@@ -5,7 +5,7 @@ Once installed, there are TWO Android launcher icons:
 1. Device Provision - this is for defining your nodes, changing configuration and settings, and actually programming the devices themselves (over USB)
 2. Ripple Commander - the main UI, for monitoring the network nodes, viewing alerts, and starting/stopping GPS tracker nodes.
 
-The Commander app currently only uses USB OTG for connecting to Ripple devices. While in the main UI, you need to have a Ripple device attached with one of the USB firmware binaries (the 'Pager or Repeater' build type).
+The Commander app currently only uses USB OTG for programming Ripple devices. While in the main UI, you need to have a Ripple device attached with either a USB firmware binaries (the 'Pager or Repeater' build type), or one of the Bluetooth Classic firmware binaries.
 
 While in the Device Provision UI you only connect a Ripple device once you are ready to program it. So, once you've defined a Repeater, for instance, ie. assigned an ID, set any config params, you would then need to program those settings into the device.
 
@@ -17,7 +17,7 @@ The main screen lists the various nodes defined in your network, and looks like 
 
 At the top of the list is a 'Group ID' selector, and a 'pencil' icon. You can actually define and program _multiple_ networks, each with a unique group ID. By default, group ID zero is selected.
 
-Tap on the pencil icon to change settings for the entire group. At present this is just the LoRa frequency you wish to use.
+Tap on the pencil icon to change settings for the entire group. At present this is just the LoRa frequency you wish to use, and the Spreading Factor. (higher is for longer range, but trade-off is it is slower)
 
 ## Defining Nodes
 
@@ -48,10 +48,10 @@ Tap on the item in the Home list to see the current status of the sensor. If it 
 ### GPS Tracker Nodes
 
 This will show similar information as above, but will display current geo-location as lat/long, plus have three radio buttons for enabling/disabling the tracking of the device.
-* OFF - will turn tracking off
+* STANDBY - will turn tracking off
 * LIVE TRACK - will turn on tracking and show location in the Map tab
 * GEO FENCE - will turn on tracking, but in geo-fence mode. This does not show current location in Map, but will generate Alert messages on the device entering or exiting the select Geo Region.
 
 ### Repeater Nodes
 
-For these you can just monitor the current battery level (and whether the device is actually reachable/online)
+For these you can monitor the current battery level (and whether the device is actually reachable/online) You can also put the repeater into STANDBY mode, which can put it into a low power mode to hibernate. NOTE: when you tap the 'ON' button it can take a few minutes until the repeater wakes from deep sleep to check for any pending mode changes.
