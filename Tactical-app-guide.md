@@ -19,6 +19,11 @@ Tap on the 'Ripple Device' list item, then enter the ID and name you will be usi
 
 Each member of the team must pick a unique numeric ID, between 1 and 250, and a display name.
 
+## Connecting
+
+To start a new session, make sure the radio is turned on, then click the CONNECT button. You should then see the main Map screen:
+![](https://github.com/spleenware/ripple/blob/master/tactical-map.png)
+
 There are a number of departures in the design of this app, and the Ripple firmware in the supporting radio unit, like:
 * keys and contact details are now stored primarily in the Ripple DEVICE. While connected, the Android handset gets a temporary copy of some information from the device, but is not persisted.
 * The Android app now operates even in the background, sending and receiving LoRa data (over Bluetooth) even when the screen is off.
