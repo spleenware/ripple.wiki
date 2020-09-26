@@ -4,6 +4,21 @@ This app is focussed on team location awareness, but can also be used for text m
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-feature.jpg)
 
+## Setup
+
+When you first run the app, you need to enable the required permissions and enable Bluetooth.
+Then, you need to pair the Ripple Tactical radio with your Android handset.
+Next, select the 'Choose..' button in the app:
+![](https://github.com/spleenware/ripple/blob/master/tactical-start.png)
+
+If pairing was successful, you should see the 'Ripple Device' listed:
+![](https://github.com/spleenware/ripple/blob/master/tactical-choose.png)
+
+Tap on the 'Ripple Device' list item, then enter the ID and name you will be using:
+![](https://github.com/spleenware/ripple/blob/master/tactical-setid.png)
+
+Each member of the team must pick a unique numeric ID, between 1 and 250, and a display name.
+
 There are a number of departures in the design of this app, and the Ripple firmware in the supporting radio unit, like:
 * keys and contact details are now stored primarily in the Ripple DEVICE. While connected, the Android handset gets a temporary copy of some information from the device, but is not persisted.
 * The Android app now operates even in the background, sending and receiving LoRa data (over Bluetooth) even when the screen is off.
