@@ -25,6 +25,15 @@ To start a new session, make sure the radio is turned on, then click the CONNECT
 You should then see the main Map screen:
 ![](https://github.com/spleenware/ripple/blob/master/tactical-map.png)
 
+## Adding Team Members
+
+Tap on the 'team' icon on the toolbar, to enter the team screen. Initially, this will be empty. Here you can 
+exchange contact details, including you public encryption keys, with other Ripple Tactical users. Tap on the 'share' icon
+in the toolbar to show your QR exchange code. Likewise, tap on the '+' icon to scan another user's QR code, and add them to your team.
+![](https://github.com/spleenware/ripple/blob/master/tactical-team.png)
+
+## Technical Notes
+
 There are a number of departures in the design of this app, and the Ripple firmware in the supporting radio unit, like:
 * keys and contact details are now stored primarily in the Ripple DEVICE. While connected, the Android handset gets a temporary copy of some information from the device, but is not persisted.
 * The Android app now operates even in the background, sending and receiving LoRa data (over Bluetooth) even when the screen is off.
