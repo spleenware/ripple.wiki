@@ -21,7 +21,8 @@ Each member of the team must pick a unique numeric ID, between 1 and 250, and a 
 
 ## Connecting
 
-To start a new session, make sure the radio is turned on, then click the CONNECT button. You should then see the main Map screen:
+To start a new session, make sure the radio is turned on, then click the CONNECT button.
+You should then see the main Map screen:
 ![](https://github.com/spleenware/ripple/blob/master/tactical-map.png)
 
 There are a number of departures in the design of this app, and the Ripple firmware in the supporting radio unit, like:
