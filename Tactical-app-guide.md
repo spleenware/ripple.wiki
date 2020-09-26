@@ -11,10 +11,10 @@ Then, you need to pair the Ripple Tactical radio with your Android handset.
 Next, select the 'Choose..' button in the app:
 ![](https://github.com/spleenware/ripple/blob/master/tactical-start.png)
 
-If pairing was successful, you should see the 'Ripple Device' listed:
+If pairing was successful, you should see the 'Ripple Device' listed in the screen below:
 ![](https://github.com/spleenware/ripple/blob/master/tactical-choose.png)
 
-Tap on the 'Ripple Device' list item, then enter the ID and name you will be using:
+Tap on the 'Ripple Device' item in the list, then enter the ID and name you will be using:
 ![](https://github.com/spleenware/ripple/blob/master/tactical-setid.png)
 
 Each member of the team must pick a unique numeric ID, between 1 and 250, and a display name.
