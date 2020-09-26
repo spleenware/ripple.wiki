@@ -1,6 +1,9 @@
 # Introduction
 
-This app is focussed on team location awareness, but can also be used for text messaging.
+This app is focussed on team location awareness, but can also be used for text messaging. The app is a companion to the Ripple Tactical radios (pictured) below. There will be instructions for making a DIY version coming soon, but you can also order pre-made units by emailing admin@spleenware.com
+
+![](https://github.com/spleenware/ripple/blob/master/tactical-feature.jpg)
+
 There are a number of departures in the design of this app, and the Ripple firmware in the supporting radio unit, like:
 * keys and contact details are now stored primarily in the Ripple DEVICE. While connected, the Android handset gets a temporary copy of some information from the device, but is not persisted.
 * The Android app now operates even in the background, sending and receiving LoRa data (over Bluetooth) even when the screen is off.
