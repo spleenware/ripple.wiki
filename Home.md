@@ -18,7 +18,7 @@ Download from Google Play: https://play.google.com/store/apps/details?id=com.spl
 
 Below are five types of Ripple devices you can purchase:
 
-![](https://drive.google.com/uc?id=1dZ9APntl7QZhr7CyuBzuwc5lmJis3RPR)
+![](https://github.com/spleenware/ripple/blob/master/for-sale-devices.jpeg)
 
 * (Top-left): Bluetooth Messenger/Repeater with OLED screen
 * (Top-right): S.O.S enabled GPS Tracker
