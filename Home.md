@@ -25,7 +25,7 @@ Below are five types of Ripple devices you can purchase:
 * (Bottom-left): GeoPager (GPS tracker + two-way pager) with OLED screen
 * (Bottom-right): USB-OTG Messenger/Repeater
 
-
+[[ripple-sensor.jpg]]
 
 And now, the general purpose Sensor Node! The connectors are for attaching any sensor module, like temperature sensor. The connectors are: GND (black), 3.3V (orange), 5V (red), Analog IN (yellow), Digital In (white)
 
