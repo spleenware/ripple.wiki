@@ -37,6 +37,22 @@ in the toolbar to show your QR exchange code. Likewise, tap on the '+' icon to s
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-team.png)
 
+## The Radio Hardware
+
+You can purchase and prepare the companion radio hardware yourself. The Ripple Tactical firmware runs on either of these boards:
+* TTGO Lora32 v2.1: [Purchase link](https://www.digitspace.com/products/wireless-iot/lpwan/lora/lora32-v2-1-esp32-oled-0-96inch-ble-wifi-wireless-module-ip5306-915mhz?0304c1269e4c81b4)
+* Heltec WiFi Lora 32 V2: [Product link](https://heltec.org/project/wifi-lora-32/)
+
+## Flashing the firmware
+
+Download this repository, or Git Clone to your local computer. There are two firmware binaries, with these file names:
+* RippleTactical.TTGO.bin
+* RippleTactical.Heltec.bin
+
+There is a very handy flashing tool you can install for flashing the firmware binaries to any of the ESP32 boards. Just install the ESPHome Flasher tool from [here](https://github.com/esphome/esphome-flasher/releases).
+
+It has a graphical interface, and you only need select the main .bin file (eg. RippleTactical-TTGO.bin), not the -partitions.bin file, select the serial port, and click the 'Flash ESP'.
+
 ## Technical Notes
 
 There are a number of departures in the design of this app, and the Ripple firmware in the supporting radio unit, like:
