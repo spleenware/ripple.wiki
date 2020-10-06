@@ -51,7 +51,15 @@ Download this repository, or Git Clone to your local computer. There are two fir
 
 There is a very handy flashing tool you can install for flashing the firmware binaries to any of the ESP32 boards. Just install the ESPHome Flasher tool from [here](https://github.com/esphome/esphome-flasher/releases).
 
+To flash the firmware you will need a standard USB cable, with a 'micro' (type B) connector.
+
 It has a graphical interface, and you only need select the main .bin file (eg. RippleTactical-TTGO.bin), not the -partitions.bin file, select the serial port, and click the 'Flash ESP'.
+
+If the firmware has been flashed successfully, you should see the 'Powered by Ripple' logo appear as it boots up.
+
+## Power supply for the radio module
+
+You can power the TTGO or Heltec boards either through the USB connector, ie. with any powerbank with USB output (eg. ones to 'top up' your smartphone) -OR- you can connect a 1S (3.7 volt) Lithium battery to the battery connector on the underside. 1S batteries are pretty common. The 18650 is popular, and has a capacity of anywhere between 2000 to 3000mAh. Will easily last a whole day, if not multiple days. Both the Heltec and TTGO boards have lithium charger circuitry, so you can just plug in the same USB cable you used for flashing to charge the attached lithium battery.
 
 ## Technical Notes
 
