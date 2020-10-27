@@ -1,6 +1,6 @@
 # Introduction
 
-This app is focussed on team location awareness, but can also be used for text messaging. The app is a companion to the Ripple Tactical radios (pictured) below. There will be instructions for making a DIY version coming soon, but you can also order pre-made units by emailing admin@spleenware.com
+This app is focussed on team location awareness, but can also be used for text messaging. The app is a companion to the Ripple Tactical radios (pictured) below. There are instructions for making your own, or you can order pre-made units by emailing admin@spleenware.com
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-feature.jpg)
 
