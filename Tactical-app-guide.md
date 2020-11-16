@@ -45,6 +45,8 @@ You can purchase and prepare the companion radio hardware yourself. The Ripple T
 
 ## Flashing the firmware
 
+If this is the first time you have connected these ESP boards to your computer, then you may need to download a driver from [Silabs](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers).
+
 Download this repository, or Git Clone to your local computer. There are two firmware binaries, with these file names:
 * RippleTactical.TTGO.bin
 * RippleTactical.Heltec.bin
