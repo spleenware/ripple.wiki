@@ -25,6 +25,15 @@ Below are five types of Ripple devices you can purchase:
 * (Bottom-left): GeoPager (GPS tracker + two-way pager) with OLED screen
 * (Bottom-right): USB-OTG Messenger/Repeater
 
+### Dedicated Repeater Node (Solar-powered)
+
+![](https://github.com/spleenware/ripple/raw/master/solar-repeater.jpg)
+
+This features a rechargeable 18650 Li-Ion battery, in waterproof case, and adjustable solar panel.
+For serious range, just mount one of these at a high altitude. So far, I have tested these to 16km with great signal.
+
+### Sensor Node
+
 ![](https://github.com/spleenware/ripple/blob/master/ripple-sensor.jpeg)
 
 And now, the general purpose Sensor Node! The connectors are for attaching any sensor module, like temperature sensor. The connectors are: GND (black), 3.3V (orange), 5V (red), Analog IN (yellow), Digital In (white)
