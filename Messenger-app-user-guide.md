@@ -16,7 +16,11 @@ Private keys are never stored on the Ripple devices, so you can actaully have a 
 
 Here you setup the connection type for the Ripple device, and also (in the **Advanced** section) whether your group will be using custom radio settings (frequency and spreading factor)
 
-![](https://lh3.googleusercontent.com/YfWawR7TvzsZHK1PFBKmHsLSSnf2KqSZoc_dLpEx93hJwEjE0xI_2dlTlzdA-lnUysw=w1440-h620-rw)
+[](https://github.com/spleenware/ripple/blob/master/messenger-prefs.png)
+
+NOTE: you can now opt to use a 'Post Office' node, which is a dedicated Repeater node which has been configured to hold virtual 'mailboxes' for each user. You need to scan the QR code of the Repeater node. The Ripple Commander app must be used to obtain this code, and to setup the Repeater. You must also have the admin use the 'Create Mailbox' action in the Commander app, to setup your virtual mailbox.
+
+The benefit of the mailboxes is that other users can send you messages even when your device is switched off. Once you turn on your device, it will automatically contact the Repeater node, and if any messages are queued, they are downloaded.
 
 ### Bluetooth LE
 
