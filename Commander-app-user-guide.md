@@ -55,3 +55,17 @@ This will show similar information as above, but will display current geo-locati
 ### Repeater Nodes
 
 For these you can monitor the current battery level (and whether the device is actually reachable/online) You can also put the repeater into STANDBY mode, which can put it into a low power mode to hibernate. NOTE: when you tap the 'ON' button it can take a few minutes until the repeater wakes from deep sleep to check for any pending mode changes.
+
+### Repeater Post Office Feature - Mailboxes
+
+Repeaters can now store and forward messages for users when their device is either off or unreachable. 
+
+The diagram below illustrates the steps for setting up a new mailbox for a user. The user can either be using the Ripple Messenger app, or be using the standalone QWERTY pager device:
+
+![](https://github.com/spleenware/ripple/blob/master/mailbox-setup-flow.jpg)
+
+1. User shares their QR code, or shares using the Exchange chat room, with the admin using the Commander app.
+2. Admin uses the 'Create Mailbox' action in the Commander app, then selects the user from list. The user's public key and ID are transmitted to the repeater, and the repeater creates a new virtual mailbox for that user.
+3. On successfully creating the mailbox, the repeater sends a signal back to Commander app.
+4. Commander then shares the QR code of the Repeater, or shares using the Exchange chat room, to the user. User adds this code/key to their profile, which then configures their app/device for Post Office forwarding.
+
