@@ -32,10 +32,12 @@ Below are five types of Ripple devices you can purchase:
 This features a rechargeable 18650 Li-Ion battery, in waterproof case, and adjustable solar panel.
 For serious range, just mount one of these at a high altitude. So far, I have tested these to 16km with great signal.
 
+NEW: Post Office feature. The dedicated repeater can now hold virtual 'mailboxes' for various users, which the admin sets up. This enables message queueing for Ripple Messenger, Ripple Tactical and QWERTY Pager users while their devices are off or are out of range.
+
 ### Sensor Node
 
 ![](https://github.com/spleenware/ripple/blob/master/ripple-sensor.jpeg)
 
-And now, the general purpose Sensor Node! The connectors are for attaching any sensor module, like temperature sensor. The connectors are: GND (black), 3.3V (orange), 5V (red), Analog IN (yellow), Digital In (white)
+And now, the general purpose Sensor Node! The connectors are for attaching any sensor module, like temperature sensor. The connectors are: GND (black), 3.3V (orange), 5V (red), Analog IN (yellow), Digital IN (white)
 
 Please contact me via email if interested: mailto:admin@spleenware.com
