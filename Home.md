@@ -36,7 +36,7 @@ NEW: Post Office feature. The dedicated repeater can now hold virtual 'mailboxes
 
 ### Sensor Node
 
-![](https://github.com/spleenware/ripple/blob/master/ripple-sensor.jpeg)
+![](https://github.com/spleenware/ripple/blob/master/ripple-sensor.jpg)
 
 And now, the general purpose Sensor Node! The connectors are for attaching any sensor module, like temperature sensor. The connectors are: GND (black), 3.3V (orange), 5V (red), Analog IN (yellow), Digital IN (white)
 
