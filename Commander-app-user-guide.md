@@ -37,6 +37,14 @@ Tap on the 'SAVE' button underneath once you are done. This just saves the _defi
 
 What actually happens here is that the device will receive its ID, config, and will also obtain an encryption shared secret for communicating with Node 1. These are all persisted in the device's EEPROM, so will survive reboots.
 
+## Configuring Dedicated Repeaters
+
+Follow the instructions above, ie. create the NEW node by plugging in the device with USB-OTG cable, but in the '...' config screen, make sure you check the 'Post Office' Enable checkbox, and enter some number for the 'maximum messages per recipient':
+
+![](https://github.com/spleenware/ripple/blob/master/repeater-setup.jpg)
+
+Then click 'SAVE' in the toolbar, then 'Save' button on next screen, then 'Program' to configure the repeater.
+
 ## Monitoring the network
 
 In the main UI, from the 'Ripple Commander' launcher icon, you will see three tabs: Home, Map, and History. In Home is a list of other nodes (excluding yourself, ie. 'Home'). In Map tab, you will see a Google Map, with live GPS Tracker locations (in red), and whatever GeoFence regions you have defined. (in green) The History tab shows a list of alerts that have been generated in the network (eg. GPS Tracker geo-fence alerts, or triggered Sensor alerts).
