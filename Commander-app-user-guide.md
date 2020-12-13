@@ -41,7 +41,7 @@ What actually happens here is that the device will receive its ID, config, and w
 
 Follow the instructions above, ie. create the NEW node by plugging in the device with USB-OTG cable, but in the '...' config screen, make sure you check the 'Post Office' Enable checkbox, and enter some number for the 'maximum messages per recipient':
 
-![](https://github.com/spleenware/ripple/blob/master/repeater-setup.jpg)
+![](https://github.com/spleenware/ripple/blob/master/repeater-setup.png)
 
 Then click 'SAVE' in the toolbar, then 'Save' button on next screen, then 'Program' to configure the repeater.
 
