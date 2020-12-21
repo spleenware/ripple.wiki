@@ -14,6 +14,12 @@ This is an SMS-like app for real-time chat in a private group, like on a camping
 
 Download from Google Play: https://play.google.com/store/apps/details?id=com.spleenware.lorapager
 
+## Ripple Tactical
+
+This is focussed on team-based location awareness, and for messaging.
+
+Download from Google Play: https://play.google.com/store/apps/details?id=com.spleenware.tactical
+
 ## Purchase Devices
 
 Below are five types of Ripple devices you can purchase:
