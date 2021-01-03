@@ -10,11 +10,16 @@ There are instructions for making your own, or you can order pre-made units by e
 
 When you first run the app, you need to enable the required permissions and enable Bluetooth.
 Then, you need to pair the Ripple Tactical radio with your Android handset.
+
+When you power on the radio, you should see a status screen like below. Take note of the Bluetooth name of the device 'Ripple:xx', and do the pairing in the Android Settings:
+
+![](https://github.com/spleenware/ripple/blob/master/tactical-device-status.jpg)
+
 Next, select the 'Choose..' button in the app:
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-start.png)
 
-If pairing was successful, you should see the 'Ripple Device' listed in the screen below:
+If pairing was successful, you should see the 'Ripple:xx' listed in the screen below:
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-choose.png)
 
