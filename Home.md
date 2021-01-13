@@ -1,6 +1,6 @@
 # Get the app
 
-There are two Android apps currently for use with Ripple LoRa devices.
+There are three Android apps currently for use with Ripple LoRa devices.
 
 ## Ripple Commander
 
