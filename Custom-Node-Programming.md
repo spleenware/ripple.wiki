@@ -3,3 +3,5 @@ If you need to create some custom sensor node, or something that just isn't cove
 This way, the Ripple board acts more like a modem, and your micro controller is the main logic.
 
 See below for an example setup:
+![](https://github.com/spleenware/ripple/blob/master/sub-controller.jpg)
+
