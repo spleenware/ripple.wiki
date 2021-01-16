@@ -22,3 +22,11 @@ Once that is established, usually in setup(), the node just sends and receive te
 This [sketch](https://github.com/spleenware/ripple/tree/master/ExampleSensor) is configured just to interact with Node 1 (called 'Home'), sending it the temperature sensor reading every 60 seconds.
 There is included 'helper' code, in the class **RippleMesh**. This provides easy to use methods for the basic setup, and sending and receiving messages.
 
+```shell
+  if (!mesh.begin(&Serial1, NODE_ID, NODE_GROUP, NODE_NAME, prv_key, pub_key, LORA_FREQUENCY, SPREADING_FACTOR)) {
+    Serial.println("Mesh.begin() failed");
+    haltFlash(2);
+  }
+```
+
+This first step, in setup(), initialises the RippleMesh helper, specify the Uart to use (Serial1), the ID of this node, and finally the radio parameters to use (frequency and spreading-factor).
