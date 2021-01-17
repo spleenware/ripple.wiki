@@ -92,3 +92,6 @@ void loop() {
   }
 }
 ```
+## External Libraries
+
+Add this library:  https://github.com/OperatorFoundation/Crypto
