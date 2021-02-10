@@ -44,6 +44,16 @@ in the toolbar to show your QR exchange code. Likewise, tap on the '+' icon to s
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-team.png)
 
+## Adding Team Members
+
+On the main map screen, tap on the round '...' floating button to see the Preferences dialog. 
+Currently there is just one setting, which determines how often your location is broadcast to your team. This has 'High, Medium, Low' options:
+High: at least 5 meters, at least 4 seconds interval.
+Mexdium: at least 10 meters, at least 16 seconds interval.
+Low: at least 20 meters, at least 32 seconds interval.
+
+![](https://github.com/spleenware/ripple/blob/master/tactical-prefs.png)
+
 ## The Radio Hardware
 
 You can purchase and prepare the companion radio hardware yourself. The Ripple Tactical firmware runs on either of these boards:
