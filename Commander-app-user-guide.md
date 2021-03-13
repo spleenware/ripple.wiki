@@ -37,6 +37,18 @@ Tap on the 'SAVE' button underneath once you are done. This just saves the _defi
 
 What actually happens here is that the device will receive its ID, config, and will also obtain an encryption shared secret for communicating with Node 1. These are all persisted in the device's EEPROM, so will survive reboots.
 
+## Configuring GPS Trackers
+
+There are no quite a few different options which can be enabled for the GPS Tracker devices:
+
+![](https://github.com/spleenware/ripple/blob/master/tracker-config.png)
+
+The SOS feature is optional, and can also be configured to activate immediately ('on boot') for specialty devices which normally stay powered off, but are powered up on some external trigger.
+
+NEW: The '**Broadcast to team**' checkbox is for when you want to use this device with the Ripple Tactical app, and have multiple users be able to monitor the location.
+
+Also, for the Heltec boards, please refer to this [Issue](https://github.com/spleenware/ripple/issues/29) for details on how to flash/configure these boards.
+
 ## Configuring Dedicated Repeaters
 
 Follow the instructions above, ie. create the NEW node by plugging in the device with USB-OTG cable, but in the '...' config screen, make sure you check the 'Post Office' Enable checkbox, and enter some number for the 'maximum messages per recipient':
