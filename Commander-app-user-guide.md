@@ -39,7 +39,7 @@ What actually happens here is that the device will receive its ID, config, and w
 
 ## Configuring GPS Trackers
 
-There are no quite a few different options which can be enabled for the GPS Tracker devices:
+There are now quite a few different options which can be enabled for the GPS Tracker devices:
 
 ![](https://github.com/spleenware/ripple/blob/master/tracker-config.png)
 
