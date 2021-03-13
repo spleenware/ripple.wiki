@@ -42,6 +42,8 @@ Tap on the 'team' icon on the toolbar, to enter the team screen. Initially, this
 exchange contact details, including you public encryption keys, with other Ripple Tactical users. Tap on the 'share' icon
 in the toolbar to show your QR exchange code. Likewise, tap on the '+' icon to scan another user's QR code, and add them to your team.
 
+**NEW**: You can now scan the QR code of a dedicated GPS Tracker device, and monitor the location of these devices. You cannot send messages to these, as they have no UI/Android connected. Also, you MUST flash the GPS Tracker device with the latest firmware, and configure it in the Ripple Commander app with the '**Broadcast to team**' option checked.
+
 ![](https://github.com/spleenware/ripple/blob/master/tactical-team.png)
 
 ## Setting Preferences
