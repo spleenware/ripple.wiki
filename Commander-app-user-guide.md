@@ -61,6 +61,11 @@ Then click 'SAVE' in the toolbar, then 'Save' button on next screen, then 'Progr
 
 In the main UI, from the 'Ripple Commander' launcher icon, you will see three tabs: Home, Map, and History. In Home is a list of other nodes (excluding yourself, ie. 'Home'). In Map tab, you will see a Google Map, with live GPS Tracker locations (in red), and whatever GeoFence regions you have defined. (in green) The History tab shows a list of alerts that have been generated in the network (eg. GPS Tracker geo-fence alerts, or triggered Sensor alerts).
 
+### Map Tab
+
+In the map tab you will see live locations of GPS Tracker devices, but you can now also 'pin' static devices like Repeaters and Sensors to the map, in case you have trouble finding them once deployed out in the wild. To do the 'pinning', just long-press on the map where you want to place a sensor/repeater, then select from the popup list:
+![](https://github.com/spleenware/ripple/blob/master/map-pin-sensor.png)
+
 ### Sensor Nodes
 
 Tap on the item in the Home list to see the current status of the sensor. If it cannot be reached the RSSI field will eventually show 'Timed Out'. Otherwise the current battery level, and sensor value will be displayed.
