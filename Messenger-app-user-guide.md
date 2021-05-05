@@ -30,7 +30,7 @@ There is currently still a bug with this connection type.
 
 Follow these steps:
 * Make sure no other Ripple devices are switched on! ie. pair your device in isolation, otherwise you could be pairing to some other device.
-* Go to the Bluetooth Settings in the handset's system preferences (typically under **Connected Devices**), then tap on **Pair new device**. Select **Ripple Device** from the list.
+* Go to the Bluetooth Settings in the handset's system preferences (typically under **Connected Devices**), then tap on **Pair new device**. Select **Ripple:xx** from the list.
 * Go back to the Ripple Messenger app, back to the Preferences screen, and select the Bluetooth Classic option. The tap on **Choose Device** button, and tap on the 'Ripple Device' in the list.
 
 ### USB On-The-Go
@@ -44,4 +44,18 @@ To get started with your group, you need to exchange contact details with the us
 ![](https://lh3.googleusercontent.com/o18BJceLjOuOKjKrjKaTXUV5FZj0J6RYPDxC2As79bL9HhR6sIV-oIXjAdFBnhOcaw=w1440-h620-rw)
 
 A temporary chat room will be created. Here you can share your contact details with the group by tapping on the **SHARE ME** button on the toolbar. You should see other users' details coming in. Just tap on each one to import into your app's contacts.
+
+## NEW: Low Power Ripple Device
+
+The low power (stand-by optimised) Ripple device has a few differences you need to be aware of. When you first power it on, there will be a screen like below:
+
+![](https://github.com/spleenware/ripple/raw/master/bt-lp1.jpg)
+
+The 'Device is not configured' means the device has not yet made a connection with the Android handset and received your ID and contacts list. The 'X' in the top-left means there is currently no Bluetooth connection. The 'Ripple:xx' is the bluetooth name you should look for during the Bluetooth Pairing step.
+
+Once the Ripple Messenger app has connected you should see the screen change to like so:
+
+![](https://github.com/spleenware/ripple/raw/master/bt-lp2.jpg)
+
+The 'ID: x' should indicate your unique ID within your group, and the top-left should show the 'connected' icon.  Also, if the device has received messages while your Android device is disconnected (ie. the Messenger app is in the background, OR the Android itself has its screen off) you should see an inbox message counter inside a box on the right-hand side of the screen. 
 
