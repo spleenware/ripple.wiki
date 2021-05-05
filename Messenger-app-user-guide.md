@@ -37,6 +37,14 @@ Follow these steps:
 
 This option is quite simple. Once selected, whenever you plug in the Ripple device it should start the connection. You will, however, be prompted by the Android system to accept the permission to connect with the peripheral. It's recommended to tick the 'Always use this app' checkbox, so that you won't be asked again. Also, this will add the benefit of auto-launching the Ripple Messenger app whenever you plug the device in.
 
+## Connection Status
+
+At any time you should be able to note whether the app has managed to connect to the Ripple device by looking at the icon on the toolbar immediately to the right of the 'Ripple' title:
+
+![](https://github.com/spleenware/ripple/raw/master/messenger-toolbar.png)
+
+The grayed-out Bluetooth icon means the connection has dropped out. This changes to solid white when a connection has been re-established.
+
 ## Exchanging contact details
 
 To get started with your group, you need to exchange contact details with the users you wish to communicate with. There is now a special chat room supported by the app, which you enter by tapping on **EXCHANGE** on the app's toolbar. You will be prompted for a 4-digit pin, which other users must also type in.
@@ -59,3 +67,4 @@ Once the Ripple Messenger app has connected you should see the screen change to 
 
 The 'ID: x' should indicate your unique ID within your group, and the top-left should show the 'connected' icon.  Also, if the device has received messages while your Android device is disconnected (ie. the Messenger app is in the background, OR the Android itself has its screen off) you should see an inbox message counter inside a box on the right-hand side of the screen. 
 
+If you are using the app and notice the Connection Status (as noted above) still shows disconnected, you will need to first press the 'screen on' hardware button to the right of the screen on the Ripple device. The Bluetooth connection can **only** be established if the device is awake! While in deep sleep, the Bluetooth connection is dropped.
