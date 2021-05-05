@@ -31,6 +31,12 @@ Below are five types of Ripple devices you can purchase:
 * (Bottom-left): GeoPager (GPS tracker + two-way pager) with OLED screen
 * (Bottom-right): USB-OTG Messenger/Repeater
 
+### NEW: Low Power Device
+
+This device connects over Bluetooth to Ripple Messenger (Android), and is optimised for long stand-by operation. It uses a deep sleep mode which still listens for LoRa data, waking up and alerting you on a new message. For the same battery, it can stay on for about 5 times as long as the other models.
+
+![](https://github.com/spleenware/ripple/blob/master/bt-low-power.jpg)
+
 ### Dedicated Repeater Node (Solar-powered)
 
 ![](https://github.com/spleenware/ripple/raw/master/solar-repeater.jpg)
