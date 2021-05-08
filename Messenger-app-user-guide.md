@@ -55,7 +55,7 @@ A temporary chat room will be created. Here you can share your contact details w
 
 ## NEW: Low Power Ripple Device
 
-The low power (stand-by optimised) Ripple device has a few differences you need to be aware of. When you first power it on, there will be a screen like below:
+The low power (stand-by optimised) Ripple device has a few differences you need to be aware of. When you power it on, there will be a screen like below:
 
 ![](https://github.com/spleenware/ripple/raw/master/bt-lp1.jpg)
 
