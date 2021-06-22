@@ -35,9 +35,13 @@ Tap on the 'SAVE' button underneath once you are done. This just saves the _defi
 
  (NOTE: for GPS Tracker nodes, there is currently a glitch where the GPS receiver will take anywhere up to about 10 seconds to initialize. The USB connection won't be active until that initialization completes, so wait a bit, until tapping 'Program')
 
+NOTE: For GeoPager nodes, you must hold down button 'A' while powering up the module over the USB-OTG connection. The OLED screen should then show 'Program Mode'. In this mode, you can then do the device provision, as described above.
+
 What actually happens here is that the device will receive its ID, config, and will also obtain an encryption shared secret for communicating with Node 1. These are all persisted in the device's EEPROM, so will survive reboots.
 
 ## Configuring GPS Trackers
+
+NOTE: these options also apply to the GeoPager modules.
 
 There are now quite a few different options which can be enabled for the GPS Tracker devices:
 
