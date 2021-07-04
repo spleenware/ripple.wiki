@@ -37,6 +37,12 @@ This device connects over Bluetooth to Ripple Messenger (Android), and is optimi
 
 ![](https://github.com/spleenware/ripple/blob/master/bt-low-power.jpg)
 
+### NEW: QWERTY Pager Pro
+
+This device is a standalone 2-way pager with a QWERTY keyboard and a GPS! No Android handset needed. It has also been optimised for long standby time.
+
+![](https://github.com/spleenware/ripple/blob/master/qwerty-geo.jpg)
+
 ### Dedicated Repeater Node (Solar-powered)
 
 ![](https://github.com/spleenware/ripple/raw/master/solar-repeater.jpg)
