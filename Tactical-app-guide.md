@@ -36,6 +36,14 @@ You should then see the main Map screen:
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-map.png)
 
+## Sending Messages
+
+You can either send direct messages, by tapping on a user's pin then on the popup window, or you can broadcast to whole team, by tapping on the icon in the toolbar.
+
+If you want to also attach a map location you can now long press a location on the map. You should see a confirmation at the bottom saying "**Map location added to clipboard**". Now bring up either the direct or broadcast message send popup, type a message like "meet here" then use the normal Android paste operation (long press on the message textbox then select 'Paste'). You should see a "**geo:**..." coordinate appended to your text.
+
+When you receive a message with a map location attached, you should see the message bubble with a link "**Show on Map**". Tap on this link to center the map to the provided location. There should also be a gray pin at the location.
+
 ## Adding Team Members
 
 Tap on the 'team' icon on the toolbar, to enter the team screen. Initially, this will be empty. Here you can 
