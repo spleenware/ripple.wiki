@@ -62,11 +62,13 @@ in the toolbar to show your QR exchange code. Likewise, tap on the '+' icon to s
 
 ## Setting Preferences
 
-On the main map screen, tap on the round '...' floating button to see the Preferences dialog. 
-Currently there is just one setting, which determines how often your location is broadcast to your team. This has 'High, Medium, Low' options:
+On the menu on the toolbar, then '**Transmit Options...**' to see the Preferences dialog. 
+This setting determines how often your location is broadcast to your team. This has 'High, Medium, Low' options:
 * High: at least 5 meters, at least 4 seconds interval.
 * Medium: at least 10 meters, at least 16 seconds interval.
 * Low: at least 20 meters, at least 32 seconds interval.
+
+You can also customise the map, by select the '**Map Type...**' menu. Options are: Normal, Satellite and Hybrid.
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-prefs.png)
 
