@@ -36,6 +36,12 @@ You should then see the main Map screen:
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-map.png)
 
+## NEW: team sidebar
+
+Tap on the small tab on the left-hand side to open the team sidebar. Here will be a list of your team, with name and some status info for each. Tap on a team member to compose a direct message to them.
+
+![](https://github.com/spleenware/ripple/blob/master/tactical-sidebar.png)
+
 ## Sending Messages
 
 You can either send direct messages, by tapping on a user's pin then on the popup window, or you can broadcast to whole team, by tapping on the icon in the toolbar.
