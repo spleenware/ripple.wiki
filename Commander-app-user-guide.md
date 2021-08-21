@@ -74,7 +74,7 @@ Tap on the item in the Home list to see the current status of the sensor. If it 
 
 ### GPS Tracker Nodes
 
-This will show similar information as above, but will display current geo-location as lat/long, plus have three radio buttons for changing the tracking mode of the device.
+This will show similar information as above, but will display current geo-location as lat/long, plus have radio buttons for changing the tracking mode of the device:
 * STANDBY - will turn tracking off
 * LIVE TRACK - will turn on tracking and show location in the Map tab
 * GEO FENCE - will turn on tracking, but in geo-fence mode. This does not show current location in Map, but will generate Alert messages on the device entering or exiting the select Geo Region.
