@@ -51,8 +51,6 @@ The SOS feature is optional, and can also be configured to activate immediately 
 
 NEW: The '**Broadcast to team**' checkbox is for when you want to use this device with the Ripple Tactical app, and have multiple users be able to monitor the location.
 
-Also, for the Heltec boards, please refer to this [Issue](https://github.com/spleenware/ripple/issues/29) for details on how to flash/configure these boards.
-
 ## Configuring Dedicated Repeaters
 
 Follow the instructions above, ie. create the NEW node by plugging in the device with USB-OTG cable, but in the '...' config screen, make sure you check the 'Post Office' Enable checkbox, and enter some number for the 'maximum messages per recipient':
@@ -76,10 +74,11 @@ Tap on the item in the Home list to see the current status of the sensor. If it 
 
 ### GPS Tracker Nodes
 
-This will show similar information as above, but will display current geo-location as lat/long, plus have three radio buttons for enabling/disabling the tracking of the device.
+This will show similar information as above, but will display current geo-location as lat/long, plus have three radio buttons for changing the tracking mode of the device.
 * STANDBY - will turn tracking off
 * LIVE TRACK - will turn on tracking and show location in the Map tab
 * GEO FENCE - will turn on tracking, but in geo-fence mode. This does not show current location in Map, but will generate Alert messages on the device entering or exiting the select Geo Region.
+* LOGGER - will turn on tracking, but does not transmit location live, instead it logs location data on the device. You use the 'Download' button to download the accumulated location data.
 
 ### Repeater Nodes
 
