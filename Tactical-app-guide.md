@@ -70,7 +70,7 @@ This setting determines how often your location is broadcast to your team. This 
 
 You can also customise the map, by select the '**Map Type...**' menu. Options are: Normal, Satellite and Hybrid.
 
-![](https://github.com/spleenware/ripple/blob/master/tactical-prefs.png)
+![](https://github.com/spleenware/ripple/blob/master/tactical_prefs.png)
 
 ## The Radio Hardware
 
