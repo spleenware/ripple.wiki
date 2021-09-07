@@ -40,6 +40,8 @@ You should then see the main Map screen:
 
 Tap on the small tab on the left-hand side to open the team sidebar. Here will be a list of your team, with name and some status info for each. Tap on a team member to compose a direct message to them.
 
+If a team member's Android is disconnected, and just heartbeat data is being sent, you will see their sidebar item is faded. Once they reconnect their handset and GPS data is flowing, then they are rendered solid again.
+
 ![](https://github.com/spleenware/ripple/blob/master/tactical-sidebar.png)
 
 ## Sending Messages
@@ -68,9 +70,13 @@ This setting determines how often your location is broadcast to your team. This 
 * Medium: at least 10 meters, at least 16 seconds interval.
 * Low: at least 20 meters, at least 32 seconds interval.
 
-You can also customise the map, by select the '**Map Type...**' menu. Options are: Normal, Satellite and Hybrid.
+**NEW**: The 'send periodic heartbeat' option will make the Ripple radio send status data even if there has been no movement, and even if the radio has lost Bluetooth connection with the Android handset. The period is 3 times the interval selected in the High/Medium/Low sensitivity option. So, for Medium, the heartbeat is sent every 48 seconds (3 x 16).
+
+Other team members can see if your location is 'old', ie. if only heartbeat data is being received, by the map pin turning to gray. It turns back to your usual colour once your Android reconnects.
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical_prefs.png)
+
+You can also customise the map, by select the '**Map Type...**' menu. Options are: Normal, Satellite and Hybrid.
 
 ## The Radio Hardware
 
