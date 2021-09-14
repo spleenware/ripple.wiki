@@ -28,6 +28,8 @@ Tap on the 'Ripple Device' item in the list, then enter the ID and name you will
 ![](https://github.com/spleenware/ripple/blob/master/tactical-setid.png)
 
 Each member of the team must pick a unique numeric ID, between 1 and 250, and a display name.
+You can also specify a custom radio frequency and spreading factor for the device. 
+NOTE: the whole team must be using the same frequency and spreading factor.
 
 ## Connecting
 
