@@ -61,6 +61,8 @@ Then click 'SAVE' in the toolbar, then 'Save' button on next screen, then 'Progr
 
 ## Monitoring the network
 
+**NOTE:*** All of the screens in this section assume you have connected a 'Home' Ripple radio to your Android. This will assume an ID of 1. The radio hardware can be any that are used with Ripple Messenger, and should be flashed with one of the Messenger firmwares (eg.  for the TTGO or Heltec boards, either Bluetooth or USB-OTG).
+
 In the main UI, from the 'Ripple Commander' launcher icon, you will see three tabs: Home, Map, and History. In Home is a list of other nodes (excluding yourself, ie. 'Home'). In Map tab, you will see a Google Map, with live GPS Tracker locations (in red), and whatever GeoFence regions you have defined. (in green) The History tab shows a list of alerts that have been generated in the network (eg. GPS Tracker geo-fence alerts, or triggered Sensor alerts).
 
 ### Home Tab
