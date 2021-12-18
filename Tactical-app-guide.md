@@ -17,7 +17,7 @@ When you power on the radio, you should see a status screen like below. Take not
 
 Next, select the 'Choose..' button in the app:
 
-![](https://github.com/spleenware/ripple/blob/master/tactical-start.png)
+![](https://github.com/spleenware/ripple/blob/master/tactical-start1.png)
 
 If pairing was successful, you should see the 'Ripple:xx' listed in the screen below:
 
@@ -46,14 +46,6 @@ If a team member's Android is disconnected, and just heartbeat data is being sen
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-sidebar.png)
 
-## Sending Messages
-
-You can either send direct messages, by tapping on a user's pin then on the popup window, or you can broadcast to whole team, by tapping on the icon in the toolbar.
-
-If you want to also attach a map location you can now long press a location on the map. You should see a confirmation at the bottom saying "**Map location added to clipboard**". Now bring up either the direct or broadcast message send popup, type a message like "meet here" then use the normal Android paste operation (long press on the message textbox then select 'Paste'). You should see a "**geo:**..." coordinate appended to your text.
-
-When you receive a message with a map location attached, you should see the message bubble with a link "**Show on Map**". Tap on this link to center the map to the provided location. There should also be a gray pin at the location.
-
 ## Adding Team Members
 
 Tap on the 'team' icon on the toolbar, to enter the team screen. Initially, this will be empty. Here you can 
@@ -63,6 +55,24 @@ in the toolbar to show your QR exchange code. Likewise, tap on the '+' icon to s
 **NEW**: You can now scan the QR code of a dedicated GPS Tracker device, and monitor the location of these devices. You cannot send messages to these, as they have no UI/Android connected. Also, you MUST flash the GPS Tracker device with the latest firmware, and configure it in the Ripple Commander app with the '**Broadcast to team**' option checked.
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-team.png)
+
+## Sending Messages
+
+You can either send direct messages, by tapping on a user's pin then on the popup window, or you can broadcast to whole team, by tapping on the icon in the toolbar.
+
+If you want to also attach a map location you can now long press a location on the map. You should see a confirmation at the bottom saying "**Map location added to clipboard**". Now bring up either the direct or broadcast message send popup, type a message like "meet here" then use the normal Android paste operation (long press on the message textbox then select 'Paste'). You should see a "**geo:**..." coordinate appended to your text.
+
+When you receive a message with a map location attached, you should see the message bubble with a link "**Show on Map**". Tap on this link to center the map to the provided location. There should also be a gray pin at the location.
+
+## NEW: Handsfree operation
+
+If you connect a wired headset to your Android, you should see the handsfree icon on the toolbar change. When the headset is detected, you can then issue voice commands, and incoming messages will be automatically spoken to you!
+
+To start the voice command, press the play/pause button on your headset once. Wait for the confirmation beep, then speak. When finished, press  the play/pause button again. The default command is simply to broadcast a message. Other commands are prefixed by starting with "Hey Ripple..". Below are the currently supported voice commands:
+* **Hey Ripple, replay|repeat**   - re-speak the last message received
+* **Hey Ripple, where is** 'x'  - locate other user 'x' (distance and bearing from you is read out)
+* **Hey Ripple, send to all|everyone**  - set mode to broadcast
+* **Hey Ripple, send to** 'x'  - send following messages only to user 'x'
 
 ## Setting Preferences
 
