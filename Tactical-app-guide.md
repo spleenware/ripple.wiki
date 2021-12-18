@@ -15,23 +15,23 @@ When you power on the radio, you should see a status screen like below. Take not
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-device-status.jpg)
 
-<table width="100%">
-<tr><td>
-![](https://github.com/spleenware/ripple/blob/master/tactical-start1.png)
-</td>
-<td>
-Next, select the 'Choose..' button in the app:
-</td>
+<table width="100%" border="0px">
+<tr>
+<td><img src="https://github.com/spleenware/ripple/raw/master/tactical-start1.png" /> </td>
+<td valign="middle"> Next, select the 'Choose..' button in the app</td>
 </tr>
+
+<tr>
+<td><img src="https://github.com/spleenware/ripple/raw/master/tactical-choose.png" /> </td>
+<td valign="middle"> If pairing was successful, you should see the 'Ripple:xx' listed in this screen</td>
+</tr>
+
+<tr>
+<td><img src="https://github.com/spleenware/ripple/raw/master/tactical-setid.png" /> </td>
+<td valign="middle"> Tap on the 'Ripple Device' item in the list, then enter the ID and name you will be using</td>
+</tr>
+
 </table>
-
-If pairing was successful, you should see the 'Ripple:xx' listed in the screen below:
-
-![](https://github.com/spleenware/ripple/blob/master/tactical-choose.png)
-
-Tap on the 'Ripple Device' item in the list, then enter the ID and name you will be using:
-
-![](https://github.com/spleenware/ripple/blob/master/tactical-setid.png)
 
 Each member of the team must pick a unique numeric ID, between 1 and 250, and a display name.
 You can also specify a custom radio frequency and spreading factor for the device. 
