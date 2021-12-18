@@ -15,9 +15,15 @@ When you power on the radio, you should see a status screen like below. Take not
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-device-status.jpg)
 
-Next, select the 'Choose..' button in the app:
-
+<table width="100%">
+<tr><td>
 ![](https://github.com/spleenware/ripple/blob/master/tactical-start1.png)
+</td>
+<td>
+Next, select the 'Choose..' button in the app:
+</td>
+</tr>
+</table>
 
 If pairing was successful, you should see the 'Ripple:xx' listed in the screen below:
 
