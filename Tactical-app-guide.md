@@ -18,7 +18,7 @@ When you power on the radio, you should see a status screen like below. Take not
 <table width="100%" border="0px">
 <tr>
 <td><img src="https://github.com/spleenware/ripple/raw/master/tactical-start1.png" /> </td>
-<td valign="middle"> Next, select the 'Choose..' button in the app</td>
+<td valign="middle"> Next, select the 'Bluetooth..' button in the app. (alternatively, if you are setting up a USB-OTG radio module, selecth 'USB-OTG' button.)</td>
 </tr>
 
 <tr>
