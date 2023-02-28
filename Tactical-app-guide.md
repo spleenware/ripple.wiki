@@ -2,7 +2,8 @@
 
 This app is focussed on team location awareness, but can also be used for text messaging. The app is a companion to the Ripple Tactical radios (pictured) below. (Download from [Google Play](https://play.google.com/store/apps/details?id=com.spleenware.tactical)).
 
-There are instructions for making your own, or you can order pre-made units by emailing admin@spleenware.com
+There are instructions for making your own, or you can order pre-made units here:
+[https://rippleradios.wordpress.com/](https://rippleradios.wordpress.com/)
 
 ![](https://github.com/spleenware/ripple/blob/master/tactical-feature.jpg)
 
@@ -18,7 +19,7 @@ When you power on the radio, you should see a status screen like below. Take not
 <table width="100%" border="0px">
 <tr>
 <td><img src="https://github.com/spleenware/ripple/raw/master/tactical-start1.png" /> </td>
-<td valign="middle"> Next, select the 'Bluetooth..' button in the app. (alternatively, if you are setting up a USB-OTG radio module, selecth 'USB-OTG' button.)</td>
+<td valign="middle"> Next, select the 'Bluetooth..' button in the app. (alternatively, if you are setting up a USB-OTG radio module, select 'USB-OTG' button.)</td>
 </tr>
 
 <tr>
@@ -33,7 +34,7 @@ When you power on the radio, you should see a status screen like below. Take not
 
 </table>
 
-Each member of the team must pick a unique numeric ID, between 1 and 250, and a display name.
+Each member of the team must pick a unique numeric ID, between 2 and 250, and a display name.
 You can also specify a custom radio frequency and spreading factor for the device. 
 NOTE: the whole team must be using the same frequency and spreading factor.
 
